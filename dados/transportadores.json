@@ -1561,5 +1561,29 @@
     "ativo": true,
     "criado_em": "2026-11-09T17:12:02",
     "atualizado_em": "2026-11-09T17:12:02"
+  },
+  {
+    "id": "375340b0-8b9b-40b7-ac60-5b7d8b4b1cf0",
+    "nome": "DREQ LOCACOES PRODUTOS E SERVICOS LTDA",
+    "cnpj": "33859765000130",
+    "logradouro": "AVENIDA OLIVEIRA PAIVA",
+    "numero": "1600",
+    "complemento": "LOJA 11",
+    "bairro": "CIDADE DOS FUNCIONARIOS",
+    "municipio": "FORTALEZA",
+    "uf": "CE",
+    "telefone": "(85) 9630-8145",
+    "email": "",
+    "tipo_credenciamento": "Número de Credenciamento",
+    "numero_credenciamento": "TR7312325/2026",
+    "validade_credenciamento": "18/11/2030",
+    "descricao_licenca": "LICENÇA AMBIENTAL POR ADESÃO E COMPROMISSO Nº 2499/2025 - SUPAD",
+    "validade_licenca": "13/05/2028",
+    "modalidades": [
+      "COLETA DE RESÍDUOS VEGETAIS E DA CONSTRUÇÃO CIVIL PROVENIENTES DE ESCAVAÇÃO, DE DEMOLIÇÃO E DE SERVIÇOS DE TERRAPLENAGEM, POR MEIO DE CAÇAMBA BASCULANTE"
+    ],
+    "ativo": true,
+    "criado_em": "2026-11-26T18:30:09",
+    "atualizado_em": "2026-11-26T18:30:09"
   }
 ]
