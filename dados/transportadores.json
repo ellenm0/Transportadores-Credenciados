@@ -1585,5 +1585,29 @@
     "ativo": true,
     "criado_em": "2026-11-26T18:30:09",
     "atualizado_em": "2026-11-26T18:30:09"
+  },
+  {
+    "id": "4da33c18-a909-4e83-bfad-c323ed4dba41",
+    "nome": "VARJOTA COLETAS SELETIVAS LTDA",
+    "cnpj": "22528555000143",
+    "logradouro": "RUA NUNES FEIJO",
+    "numero": "515",
+    "complemento": "",
+    "bairro": "PARQUE SANTA MARIA",
+    "municipio": "FORTALEZA",
+    "uf": "CE",
+    "telefone": "(85) 3267-6050",
+    "email": "",
+    "tipo_credenciamento": "Número de Credenciamento",
+    "numero_credenciamento": "TR5905638/2024",
+    "validade_credenciamento": "11/11/2030",
+    "descricao_licenca": "LICENÇA AMBIENTAL PARA ATIVIDADES - REGULARIZAÇÃO (LAR_PD138/2026)",
+    "validade_licenca": "29/09/2031",
+    "modalidades": [
+      "COLETA DE RESÍDUOS VEGETAIS E DA CONSTRUÇÃO CIVIL COM FORNECIMENTO DE CAÇAMBA ESTACIONÁRIA"
+    ],
+    "ativo": true,
+    "criado_em": "2026-11-26T18:43:11",
+    "atualizado_em": "2026-11-26T18:43:11"
   }
 ]
